@@ -382,9 +382,9 @@ export default function VerifyClient() {
   const company = s?.company || {
     name: 'Al Ammana Developers Real Estate & Construction',
     tagline: 'Trust. Value. Growth.',
-    phone: '+92 335 8078262',
+    phone: '+92 337 7503111 | +92 308 7750009',
     email: 'rabta@alammana.pk',
-    address: 'Office No. 4, Level 2 Vertical 4, Opposite ARC Monument, Faisal Hills',
+    address: 'Office No. C-3, Lower Ground Floor, Vertical Four, Near Arch Monument, Main Boulevard, A Block, Faisal Hills, Taxila',
     website: 'www.alammana.pk'
   };
 
@@ -434,7 +434,7 @@ export default function VerifyClient() {
                 <RotateCcw className="w-4 h-4" /> Try Another Code
               </button>
               <a
-                href="https://wa.me/923358078262"
+                href="https://wa.me/923377503111"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-[#D4B896] text-[#6B0F1A] text-sm font-medium hover:bg-[#FAF6EF] transition"
@@ -589,7 +589,7 @@ export default function VerifyClient() {
                         <div className="receipt-field"><dt>CNIC</dt><dd>{fieldVal(s.purchaserCnic, '33303-7925690-7')}</dd></div>
                       </div>
                       <div className="receipt-row">
-                        <div className="receipt-field receipt-field-mobile"><dt>MOBILE</dt><dd>{fieldVal(s.purchaserMobile, '+923358078262')}</dd></div>
+                        <div className="receipt-field receipt-field-mobile"><dt>MOBILE</dt><dd>{fieldVal(s.purchaserMobile, '+923377503111')}</dd></div>
                         <div className="receipt-field receipt-field-address"><dt>ADDRESS</dt><dd>{fieldVal(s.purchaserAddress, 'Alammana developers vertical arcade faisal hills')}</dd></div>
                       </div>
                     </dl>
@@ -694,12 +694,12 @@ export default function VerifyClient() {
                   <ExternalLink className="w-4 h-4" /> Open Customer Portal (rabta.alammana.pk)
                 </a>
                 <a
-                  href={`https://wa.me/923358078262?text=${encodeURIComponent(`Hello Al Ammana Team, I verified receipt #${data.number} online and would like to request my official ledger statement.`)}`}
+                  href={`https://wa.me/923377503111?text=${encodeURIComponent(`Hello Al Ammana Team, I verified receipt #${data.number} online and would like to request my official ledger statement.`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl border border-emerald-600 bg-white text-emerald-800 text-sm font-semibold hover:bg-emerald-50 shadow-sm transition"
                 >
-                  <MessageSquare className="w-4 h-4 text-emerald-600" /> WhatsApp Accounts (+92 335 8078262)
+                  <MessageSquare className="w-4 h-4 text-emerald-600" /> WhatsApp Accounts (+92 337 7503111)
                 </a>
               </div>
             </div>
