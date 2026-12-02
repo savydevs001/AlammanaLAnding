@@ -20,12 +20,12 @@ export function GET() {
   lines.push(
     '> Alammana Developers is a real estate, architectural planning, and construction company based in the ' +
       'Islamabad-Rawalpindi region, focusing on societies like Faisal Hills, B-17 Multi Gardens, and Faisal Town. ' +
-      'Headquartered in Vertical Four, A Block, Faisal Hills, Taxila, we build homes on published block-wise rates ' +
+      'Headquartered at Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad, Pakistan, we build homes on published block-wise rates ' +
       'with 24/7 live site cameras, structure safe house installment plans, and sell plots and commercial properties ' +
       'as an authorized sales partner. Note: alammana.pk is the official, primary operational platform for Pakistan.'
   );
   lines.push('');
-  lines.push('Office: Office No. C-3, Lower Ground Floor, Vertical Four, Near Arch Monument, Main Boulevard, A Block, Faisal Hills, Taxila.');
+  lines.push('Office: Alammana Developers, Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad, Pakistan.');
   lines.push('Phone: +92 337 7503111 · +92 308 7750009');
   lines.push('WhatsApp: https://wa.me/923377503111 · https://wa.me/923087750009');
   lines.push('Email: rabta@alammana.pk');

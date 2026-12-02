@@ -124,8 +124,8 @@ export default function HomeClient() {
       <section className="bg-white border-y border-sand/40 grid grid-cols-1 md:grid-cols-4">
         <div className="border-b md:border-b-0 md:border-r border-sand/40 p-8 flex flex-col justify-center">
           <span className="text-[12px] font-bold text-ink/40 uppercase tracking-widest mb-1">Headquarters</span>
-          <p className="text-sm font-semibold">Vertical Four, A Block, Faisal Hills</p>
-          <p className="text-[12px] text-ink/50">Near Arch Monument, Taxila</p>
+          <p className="text-sm font-semibold">Ground Floor, Legend46, Main Civic Center</p>
+          <p className="text-[12px] text-ink/50">Block A, Faisal Hills, Islamabad</p>
         </div>
         <div className="border-b md:border-b-0 md:border-r border-sand/40 p-8 flex flex-col justify-center">
           <span className="text-[12px] font-bold text-ink/40 uppercase tracking-widest mb-1">Chairman</span>
@@ -157,7 +157,7 @@ export default function HomeClient() {
               Alammana Developers is a real estate, architectural planning, and construction company based in the Islamabad-Rawalpindi region.
             </h2>
             <p className="text-base sm:text-lg text-ink/75 leading-relaxed">
-              Operating directly from Vertical Four on the Main Boulevard of A Block, Faisal Hills, Taxila, 
+              Operating directly from Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad, Pakistan, 
               we specialize in residential construction packages, authorized society plot transfers, 
               and client-centric real estate investments across <strong>Faisal Hills, Sector B-17 Multi Gardens, and Faisal Town</strong>.
             </p>

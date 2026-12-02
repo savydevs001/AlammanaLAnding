@@ -131,7 +131,7 @@ export default function ContactClient() {
             <div className="rounded-3xl overflow-hidden shadow-xl border border-sand/40">
               <iframe
                 src={CONTACT.mapEmbedUrl}
-                title="Alammana Developers head office — Vertical Four, A Block, Faisal Hills, Taxila"
+                title="Alammana Developers head office — Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad, Pakistan"
                 className="w-full h-[300px] border-0"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

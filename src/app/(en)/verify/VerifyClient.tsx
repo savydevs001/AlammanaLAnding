@@ -384,7 +384,7 @@ export default function VerifyClient() {
     tagline: 'Trust. Value. Growth.',
     phone: '+92 337 7503111 | +92 308 7750009',
     email: 'rabta@alammana.pk',
-    address: 'Office No. C-3, Lower Ground Floor, Vertical Four, Near Arch Monument, Main Boulevard, A Block, Faisal Hills, Taxila',
+    address: 'Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad, Pakistan',
     website: 'www.alammana.pk'
   };
 
@@ -590,7 +590,7 @@ export default function VerifyClient() {
                       </div>
                       <div className="receipt-row">
                         <div className="receipt-field receipt-field-mobile"><dt>MOBILE</dt><dd>{fieldVal(s.purchaserMobile, '+923377503111')}</dd></div>
-                        <div className="receipt-field receipt-field-address"><dt>ADDRESS</dt><dd>{fieldVal(s.purchaserAddress, 'Alammana developers vertical arcade faisal hills')}</dd></div>
+                        <div className="receipt-field receipt-field-address"><dt>ADDRESS</dt><dd>{fieldVal(s.purchaserAddress, 'Alammana Developers, Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad, Pakistan')}</dd></div>
                       </div>
                     </dl>
                   </section>

@@ -79,9 +79,9 @@ export function organizationSchema(inLanguage: SchemaLanguage = 'en-PK') {
       address: {
         '@type': 'PostalAddress',
         streetAddress:
-          'Office No. C-3, Lower Ground Floor, Vertical Four, Near Arch Monument, Main Boulevard, A Block',
-        addressLocality: 'Faisal Hills, Taxila',
-        addressRegion: 'Rawalpindi, Punjab',
+          'Ground Floor, Legend46, Main Civic Center, Block A',
+        addressLocality: 'Faisal Hills',
+        addressRegion: 'Islamabad',
         addressCountry: 'PK',
       },
       geo: { '@type': 'GeoCoordinates', latitude: 33.7294, longitude: 73.0931 },

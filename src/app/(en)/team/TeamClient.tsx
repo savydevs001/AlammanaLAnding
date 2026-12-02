@@ -14,9 +14,9 @@ export default function TeamClient({ team }: { team: TeamMember[] }) {
     description: 'Premium Faisal Hills and Islamabad real estate developer',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Office No. C-3, Lower Ground Floor, Vertical Four, Near Arch Monument, Main Boulevard, A Block',
-      addressLocality: 'Faisal Hills, Taxila',
-      addressRegion: 'Rawalpindi, Punjab',
+      streetAddress: 'Ground Floor, Legend46, Main Civic Center, Block A',
+      addressLocality: 'Faisal Hills',
+      addressRegion: 'Islamabad',
       addressCountry: 'PK',
     },
     team: team.map(member => ({

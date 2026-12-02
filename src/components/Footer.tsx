@@ -143,7 +143,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <MapPin size={16} className="text-sand shrink-0" />
-                <span className="font-semibold">Vertical Four, A Block, Faisal Hills, Taxila</span>
+                <span className="font-semibold">Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad, Pakistan</span>
               </li>
             </ul>
           </div>

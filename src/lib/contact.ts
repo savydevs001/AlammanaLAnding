@@ -37,15 +37,15 @@ export const CONTACT = {
 
   email: 'rabta@alammana.pk',
   /** Short form for tight spaces (footer, cards). */
-  addressShort: 'Vertical Four, A Block, Faisal Hills',
+  addressShort: 'Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills',
   /** Full postal address — keep this identical everywhere it appears, including
    *  Google Business Profile, so local-search signals stay consistent. */
   addressLine:
-    'Office No. C-3, Lower Ground Floor, Vertical Four, Near Arch Monument, Main Boulevard, A Block, Faisal Hills',
-  addressLocality: 'Taxila',
-  addressRegion: 'Rawalpindi, Punjab',
+    'Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad, Pakistan',
+  addressLocality: 'Faisal Hills',
+  addressRegion: 'Islamabad',
   mapEmbedUrl:
-    'https://maps.google.com/maps?q=Vertical+Four+Arch+Monument+Faisal+Hills+Taxila&output=embed',
+    'https://maps.google.com/maps?q=Legend46+Main+Civic+Center+Block+A+Faisal+Hills+Islamabad+Pakistan&output=embed',
   facebook: 'https://www.facebook.com/alammana.pk',
   instagram: 'https://www.instagram.com/alammanapk/',
 } as const;

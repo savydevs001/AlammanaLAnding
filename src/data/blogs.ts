@@ -2859,7 +2859,7 @@ Building in Faisal Hills? Our architects plan layouts around each plot’s facin
     id: 'authorized-faisal-hills-property-dealers-taxila',
     title: 'Top Faisal Hills Property Dealers: How to Verify Authorized Agents in Taxila & Islamabad',
     excerpt: 'A practical guide to choosing authentic Faisal Hills property dealers. Learn how to verify authorized sales partners, check file transfers, and avoid unauthorized roadside brokers.',
-    keyTakeaway: 'When buying residential or commercial property in Faisal Hills, always transact through an official Authorized Sales Partner registered with Zedem International and the Faisal Town Group. Authorized partners have direct portal access to the society master ledger, verify NDC (No Demand Certificate) clearances, and execute legal transfers without illicit surcharges or duplicate open-file risks. Alammana Developers operates directly from Vertical Four, A Block, Faisal Hills.',
+    keyTakeaway: 'When buying residential or commercial property in Faisal Hills, always transact through an official Authorized Sales Partner registered with Zedem International and the Faisal Town Group. Authorized partners have direct portal access to the society master ledger, verify NDC (No Demand Certificate) clearances, and execute legal transfers without illicit surcharges or duplicate open-file risks. Alammana Developers operates directly from Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad.',
     date: 'November 15, 2026',
     isoDate: '2026-11-15',
     author: 'Haseeb Bhatti',
@@ -2902,7 +2902,7 @@ A professional Faisal Hills property dealer is completely transparent about clos
 - **Official Society Transfer Fees**: Paid directly via pay order or bank challan in favor of the society (Zedem International), not deposited into a personal account.
 - **Government Withholding Taxes (Sections 236C and 236K)**: Paid through FBR computerized payment receipts (CPRs).
 
-At Alammana Developers, our head office is permanently established at Vertical Four on the Main Boulevard of A Block, Faisal Hills. You can verify our inventory on our [properties page](/properties), review current [block-by-block construction rates](/payment-plans), or sit with our sales team to verify any file before entering negotiations.
+At Alammana Developers, our head office is permanently established at Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad. You can verify our inventory on our [properties page](/properties), review current [block-by-block construction rates](/payment-plans), or sit with our sales team to verify any file before entering negotiations.
 `,
     faqs: [
       { q: 'How do I know if a property dealer in Faisal Hills is authorized?', a: 'Ask for their official Authorized Sales Partner certificate issued by Zedem International or Faisal Town Group, and verify their corporate registration. Authorized partners maintain permanent corporate offices inside the society rather than temporary roadside desks.' },
@@ -3087,7 +3087,7 @@ Faisal Hills is divided into distinct sectors, each serving different buyer time
 Located right at the main entrance adjacent to the N-5 G.T. Road and the grand central monument. Executive Block is the most prestigious address in the society, featuring the highest concentration of commercial plazas, banking branches, and luxury 1 Kanal and 10 Marla constructed residences. Possession is active.
 
 ### Block A
-The flagship residential sector. Block A boasts 225-foot-wide central boulevards, completed underground electrical distribution, functional parks, and mosques. Alammana Developers' headquarters is located here in Vertical Four. It is the premier choice for families looking to start immediate construction.
+The flagship residential sector. Block A boasts 225-foot-wide central boulevards, completed underground electrical distribution, functional parks, and mosques. Alammana Developers' headquarters is located here at Ground Floor, Legend46, Main Civic Center, Block A, Faisal Hills, Islamabad. It is the premier choice for families looking to start immediate construction.
 
 ### Block B & Block C
 Offering stunning panoramic views of the Margalla mountain range, Blocks B and C provide a peaceful living environment slightly removed from the commercial bustle. These blocks feature 5 Marla, 8 Marla, and 10 Marla plots at price points accessible to growing families.
