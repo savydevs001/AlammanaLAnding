@@ -49,6 +49,8 @@ function NumberInput({ label, value, onChange, suffix, hint, step, money }: { la
       <div className="relative">
         <input
           type="number"
+          // Scrolling the page over a focused box must not change the amount.
+          onWheel={(e) => e.currentTarget.blur()}
           inputMode="decimal"
           step={step ?? 'any'}
           className={inputCls}

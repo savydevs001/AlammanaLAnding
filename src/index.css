@@ -185,3 +185,7 @@
 [lang|='ar'] h1 {
   font-size: clamp(1.8rem, 4.2vw, 3.3rem);
 }
+
+/* No little arrows in number boxes: easy to hit by accident. */
+input[type='number'] { appearance: textfield; -moz-appearance: textfield; }
+input[type='number']::-webkit-inner-spin-button, input[type='number']::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
