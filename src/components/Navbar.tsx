@@ -55,7 +55,7 @@ export default function Navbar() {
       <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between gap-3 h-16 md:h-20">
           <Link href={localeHref('/', locale)} className="flex items-center gap-2 md:gap-3 shrink-0 mr-2 lg:mr-4">
-            <span className="w-9 h-9 md:w-11 md:h-11 rounded-lg overflow-hidden bg-white border border-sand shrink-0">
+            <span className="w-9 h-9 md:w-11 md:h-11 shrink-0">
               <img
                 src="/assets/logo.webp"
                 alt="Alammana Developers"

@@ -41,7 +41,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="col-span-1 md:col-span-2">
             <div className="flex items-center gap-4 mb-6">
-              <div className="w-12 h-12 rounded-lg overflow-hidden bg-white border border-sand/30">
+              <div className="w-12 h-12">
                 <img
                   src="/assets/logo.webp"
                   alt="Alammana Developers logo"
